@@ -1,0 +1,31 @@
+POST http://localhost:3333/videos
+Content-Type: application/json
+
+{
+    "title": "Nayara cortando o cabelo",
+    "description": "Quanto tempo a Nayara demorou para cortar o cabelo",
+    "duration": 1500
+}
+
+###
+GET http://localhost:3333/videos
+
+###
+PUT http://localhost:3333/videos/aa2b6500-0b68-42dc-b5a3-97190a10d7a3
+Content-Type: application/json
+
+{
+    "title": "Esse é o meu vídeo",
+    "description": "Essa é a descrição do meu vídeo",
+    "duration": 180
+}
+
+###
+DELETE  http://localhost:3333/videos/aa2b6500-0b68-42dc-b5a3-97190a10d7a3
+Content-Type: application/json
+
+{
+    "title": "Carros 3",
+    "description": "Relâmpago Marquinhos tem um outro desafio ",
+    "duration": 180
+}
