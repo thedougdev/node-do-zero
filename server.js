@@ -78,7 +78,7 @@ server.delete("/videos/:id", async (req, reply) => {
 // Inicialização do servidor
 const start = async () => {
   try {
-    await server.listen({ port: process.env.PORT ?? 3333 });
+    await server.listen({ host: "0.0.0.0", port: process.env.PORT ?? 3333 });
   } catch (err) {
     server.log.error(err);
     process.exit(1);
